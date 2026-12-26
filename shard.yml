@@ -1,0 +1,7 @@
+name: ara4349
+version: 1.0.0
+description: ARA 4349 Curator Video Editing screen agent (Crystal core, trilingual, local-first)
+authors:
+  - Allyson
+crystal: '>= 1.10.0'
+license: MIT
